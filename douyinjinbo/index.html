@@ -1,0 +1,851 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抖音禁播视频在线_违规内容审核查询_抖音禁播视频在线查询</title>
+<meta name="description" content="抖音禁播视频在线查询平台，汇总违规类型、申诉流程与审核口径，帮助创作者快速判断内容风险、合规发布与申诉。">
+<meta name="keywords" content="抖音禁播视频在线,违规内容审核查询,抖音禁播视频在线查询">
+<meta name="author" content="抖音禁播视频在线">
+<meta property="og:title" content="抖音禁播视频在线_违规内容审核查询_抖音禁播视频在线查询">
+<meta property="og:description" content="抖音禁播视频在线查询平台，汇总违规类型、申诉流程与审核口径，帮助创作者快速判断内容风险、合规发布与申诉。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/douyin-ban-online/">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#16479b;
+  --brand-light:#e6f0ff;
+  --accent:#ff5d5d;
+  --ink:#161b26;
+  --ink-2:#3d4759;
+  --ink-3:#6b7686;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --line:#dfe6f0;
+  --ok:#1a9c6b;
+  --warn:#c98a00;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(22,27,38,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;color:var(--ink)}
+h2{font-size:1.65rem;margin:0 0 .6rem}
+h3{font-size:1.18rem;margin:0 0 .5rem}
+p{margin:0 0 1rem;color:var(--ink-2)}
+.container{width:min(100% - 2rem,var(--maxw));margin:0 auto}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* ===== 顶部 ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.65rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.12rem;letter-spacing:.3px;
+  color:var(--brand-dark);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:4px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  flex:0 0 auto;
+}
+.main-nav{margin-left:auto;display:flex;align-items:center;gap:.35rem}
+.main-nav a{
+  padding:.45rem .7rem;border-radius:9px;font-size:.93rem;
+  color:var(--ink-2);font-weight:500;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;outline:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-light);color:var(--brand-dark);
+  border:1px solid #cfe0fb;border-radius:10px;padding:.45rem .75rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* ===== 首屏 ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0f2c5c 0%,#1f4fa8 55%,#2f6fd6 100%);
+  color:#fff;
+  padding:3.2rem 0 3rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-12%;top:-30%;
+  width:52vw;height:52vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,93,93,.32),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+}
+.hero h1{
+  color:#fff;font-size:clamp(1.7rem,4vw,2.55rem);
+  margin:0 0 1rem;letter-spacing:.5px;
+}
+.hero .lead{color:#dbe7ff;font-size:1.02rem;max-width:46ch}
+.badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.1rem}
+.badge{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  color:#eaf1ff;font-size:.8rem;padding:.28rem .7rem;border-radius:999px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:none;cursor:pointer;font-family:inherit;font-size:.95rem;font-weight:600;
+  padding:.7rem 1.25rem;border-radius:11px;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(255,93,93,.35)}
+.btn-primary:hover{background:#f04b4b;box-shadow:0 10px 24px rgba(255,93,93,.45)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.btn-line{background:#fff;color:var(--brand-dark);border:1px solid var(--line)}
+.btn-line:hover{background:var(--brand-light)}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+
+.hero-card{
+  background:rgba(255,255,255,.1);
+  border:1px solid rgba(255,255,255,.25);
+  border-radius:18px;padding:1.15rem 1.2rem;
+  backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:.95rem;color:#dbe7ff;font-weight:600;margin-bottom:.8rem}
+.hero-stat{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;text-align:center}
+.hero-stat b{display:block;font-size:1.35rem;color:#fff}
+.hero-stat span{font-size:.78rem;color:#c6d8ff}
+
+/* ===== 通用 Section ===== */
+section{padding:3rem 0}
+.section-head{max-width:720px;margin-bottom:1.6rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.5px;
+  color:var(--brand);background:var(--brand-light);padding:.22rem .7rem;border-radius:999px;margin-bottom:.6rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:1.25rem;
+}
+
+/* 搜索筛选 */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.2rem;
+}
+.search-box{
+  flex:1 1 260px;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:11px;padding:.55rem .8rem;
+  box-shadow:var(--shadow);
+}
+.search-box input{
+  border:none;outline:none;flex:1;font-family:inherit;font-size:.95rem;color:var(--ink);background:transparent;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  font-family:inherit;font-size:.85rem;padding:.4rem .85rem;border-radius:999px;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.result-note{font-size:.85rem;color:var(--ink-3);margin-bottom:1rem}
+
+/* 风险卡片网格 */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.risk-card{
+  display:flex;flex-direction:column;gap:.6rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  cursor:pointer;
+}
+.risk-card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(22,27,38,.13);border-color:#c8dcfb}
+.risk-card:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.risk-card .thumb{aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#dbe6f7}
+.risk-card .thumb img{width:100%;height:100%;object-fit:cover}
+.risk-card h3{font-size:1.02rem}
+.risk-meta{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;font-size:.75rem;color:var(--ink-3)}
+.tag{background:#eef3fb;color:#41628f;padding:.12rem .5rem;border-radius:6px}
+.tag.high{background:#fdeaea;color:#b22424}
+.tag.mid{background:#fff3dd;color:#96660a}
+.tag.low{background:#e8f7ef;color:#137152}
+.risk-card .desc{font-size:.9rem;color:var(--ink-2);flex:1}
+.card-actions{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin-top:.2rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:9px;padding:.32rem .68rem;font-size:.82rem;cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.3rem;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.mini-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn.fav.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.mini-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.hidden{display:none !important}
+
+/* 流程 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.step{position:relative;padding-top:1.4rem}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:0;left:0;
+  width:30px;height:30px;border-radius:9px;
+  background:var(--brand);color:#fff;font-weight:700;font-size:.9rem;
+  display:grid;place-items:center;
+}
+.step h3{font-size:1rem;margin-top:.2rem}
+
+/* 信息列表 */
+.info-list{display:grid;gap:.9rem}
+.info-item{
+  display:flex;gap:.9rem;align-items:flex-start;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.95rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.info-item:hover{border-color:#c8dcfb;box-shadow:var(--shadow)}
+.info-item .ico{
+  flex:0 0 auto;width:34px;height:34px;border-radius:9px;background:var(--brand-light);
+  color:var(--brand-dark);display:grid;place-items:center;font-weight:700;font-size:.85rem;
+}
+.info-item h3{font-size:1rem;margin-bottom:.25rem}
+.info-item p{font-size:.9rem;margin:0}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  font-family:inherit;font-size:.98rem;font-weight:600;color:var(--ink);
+  padding:1rem 1.1rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7fafe}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:.85rem}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-a p{font-size:.92rem;margin:0}
+
+/* 文章/评论 */
+.split{display:grid;grid-template-columns:1.4fr 1fr;gap:1.4rem;align-items:start}
+.comment-list{display:grid;gap:.8rem;margin-top:.6rem}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:11px;padding:.8rem .95rem;
+  display:none;
+}
+.comment.show{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.comment b{font-size:.9rem}
+.comment span{font-size:.75rem;color:var(--ink-3);margin-left:.4rem}
+.comment p{font-size:.88rem;margin:.3rem 0 0}
+
+/* 通栏 CTA */
+.cta{
+  background:linear-gradient(130deg,#123a78,#1f6feb);
+  border-radius:20px;color:#fff;padding:2.2rem;display:flex;gap:1.6rem;
+  align-items:center;justify-content:space-between;flex-wrap:wrap;
+}
+.cta h2{color:#fff;margin-bottom:.4rem}
+.cta p{color:#d3e2ff;margin:0;max-width:52ch}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#161b26;color:#fff;padding:.7rem 1.1rem;border-radius:11px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.05rem;
+  display:grid;place-items:center;box-shadow:0 8px 22px rgba(31,111,235,.4);
+  opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* 页脚 */
+.site-footer{
+  background:#0f1a2e;color:#b9c8e0;padding:2.6rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+.site-footer a{color:#b9c8e0;font-size:.88rem;display:block;padding:.15rem 0}
+.site-footer a:hover{color:#fff}
+.site-footer p{color:#8fa3c2;font-size:.88rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7f92b0;
+}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero{padding:2.6rem 0}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem .9rem .9rem;gap:.15rem;display:none;
+    box-shadow:0 12px 24px rgba(22,27,38,.1);
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{padding:.65rem .6rem}
+  .nav-toggle{display:block}
+  .header-inner{position:relative;padding:.6rem 0}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  h2{font-size:1.4rem}
+  section{padding:2.2rem 0}
+  .cta{padding:1.6rem;border-radius:16px}
+  .hero-stat b{font-size:1.15rem}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr}
+  .logo{font-size:1rem}
+  .hero-actions .btn{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>抖音禁播视频在线</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#risk">风险类型</a>
+      <a href="#process">申诉流程</a>
+      <a href="#cases">实务解析</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系与反馈</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- 首屏 -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="badge-row">
+          <span class="badge">违规类型数据库</span>
+          <span class="badge">审核口径解析</span>
+          <span class="badge">申诉进度参考</span>
+        </div>
+        <h1>抖音禁播视频在线查询与违规内容审核参考平台</h1>
+        <p class="lead">汇聚内容风控的常见判定规则与真实争议场景，为创作者提供抖音禁播视频在线自查、违规原因定位与申诉准备的一站式参考。内容持续更新，覆盖口播、剧情、带货、直播切片等多种创作形态。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#risk">查看风险类型库</a>
+          <a class="btn btn-ghost" href="#process">了解申诉流程</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="平台数据概览">
+        <h2>内容风控参考概要</h2>
+        <div class="hero-stat">
+          <div><b>42</b><span>违规类型</span></div>
+          <div><b>18</b><span>申诉场景</span></div>
+          <div><b>6</b><span>审核维度</span></div>
+        </div>
+        <p style="font-size:.84rem;color:#c6d8ff;margin-top:.9rem">数据基于公开规则整理与创作者反馈归纳，用于查询参考与自查提示。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 风险类型库 -->
+  <section id="risk">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">RISK LIBRARY</span>
+        <h2>抖音禁播视频在线风险类型库</h2>
+        <p>以下内容围绕抖音禁播视频在线的高频触发点整理，点击卡片可查看要点，支持按关键词搜索与标签筛选。限流与违规信息仅供参考，不替代官方规则。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索风险类型</label>
+          <input id="searchInput" type="search" placeholder="搜索：口播敏感词、医疗、未成年人、引流……" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="标签筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="内容">内容</button>
+          <button class="chip" data-tag="商业">商业</button>
+          <button class="chip" data-tag="安全">安全</button>
+          <button class="chip" data-tag="版权">版权</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">共展示 6 条参考条目</p>
+
+      <div class="grid grid-3" id="riskGrid">
+        <article class="card risk-card" data-tag="内容" tabindex="0">
+          <div class="thumb"><img src="https://picsum.photos/seed/ban1/640/360" alt="口播场景中出现敏感表述的画面示意" loading="lazy"></div>
+          <div class="risk-meta"><span class="tag high">高风险</span><span>口播表述</span></div>
+          <h3>口播中的绝对化与承诺性表述</h3>
+          <p class="desc">使用“最”“第一”“保证”等绝对化用语，或对效果作出明确承诺，容易触发抖音禁播视频在线的判定。建议改用可验证的事实描述，并保留素材依据。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" data-count="128">👍 <span>128</span></button>
+            <button class="mini-btn fav">☆ 收藏</button>
+            <button class="mini-btn copy">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card risk-card" data-tag="安全" tabindex="0">
+          <div class="thumb"><img src="https://picsum.photos/seed/ban2/640/360" alt="安全警示类题材拍摄现场示意" loading="lazy"></div>
+          <div class="risk-meta"><span class="tag high">高风险</span><span>安全警示</span></div>
+          <h3>危险动作与不当示范类内容</h3>
+          <p class="desc">高空、明火、锐器等危险动作若缺少防护说明与警示提示，往往被判定为不当示范。创作时应在画面和字幕中补充安全提示，避免儿童模仿。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" data-count="96">👍 <span>96</span></button>
+            <button class="mini-btn fav">☆ 收藏</button>
+            <button class="mini-btn copy">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card risk-card" data-tag="商业" tabindex="0">
+          <div class="thumb"><img src="https://picsum.photos/seed/ban3/640/360" alt="站外引流二维码曝光画面示意" loading="lazy"></div>
+          <div class="risk-meta"><span class="tag mid">中风险</span><span>站外引流</span></div>
+          <h3>站外引流与私下交易引导</h3>
+          <p class="desc">画面中出现联系方式、二维码或“加我私聊”等引导，属于抖音禁播视频在线查询中的高频条目。推广需求建议走平台内的商业化路径与合规话术。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" data-count="143">👍 <span>143</span></button>
+            <button class="mini-btn fav">☆ 收藏</button>
+            <button class="mini-btn copy">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card risk-card" data-tag="内容" tabindex="0">
+          <div class="thumb"><img src="https://picsum.photos/seed/ban4/640/360" alt="医疗健康类科普内容拍摄示意" loading="lazy"></div>
+          <div class="risk-meta"><span class="tag high">高风险</span><span>专业资质</span></div>
+          <h3>医疗健康与功效宣称类内容</h3>
+          <p class="desc">涉及疾病诊疗、药品功效、瘦身美白等宣称，需要相应的资质与证据。缺乏依据的养生偏方、夸大疗效容易被限流或下架，属于抖音禁播视频在线常见争议点。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" data-count="207">👍 <span>207</span></button>
+            <button class="mini-btn fav">☆ 收藏</button>
+            <button class="mini-btn copy">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card risk-card" data-tag="版权" tabindex="0">
+          <div class="thumb"><img src="https://picsum.photos/seed/ban5/640/360" alt="影视片段二次创作剪辑界面示意" loading="lazy"></div>
+          <div class="risk-meta"><span class="tag mid">中风险</span><span>版权素材</span></div>
+          <h3>影视剪辑与背景音乐版权问题</h3>
+          <p class="desc">未经授权的影视片段、他人原创画面和音乐，可能因版权原因被处理。二次创作应控制引用比例，加入足够评论性内容，优先使用平台授权曲库。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" data-count="85">👍 <span>85</span></button>
+            <button class="mini-btn fav">☆ 收藏</button>
+            <button class="mini-btn copy">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card risk-card" data-tag="安全" tabindex="0">
+          <div class="thumb"><img src="https://picsum.photos/seed/ban6/640/360" alt="未成年人参与拍摄的注意提示画面示意" loading="lazy"></div>
+          <div class="risk-meta"><span class="tag low">关注项</span><span>未成年人保护</span></div>
+          <h3>涉及未成年人的画面与话术</h3>
+          <p class="desc">未成年人出镜需征得监护人同意，避免过度成人化装扮、商业推销与不当引导。此类内容在抖音禁播视频在线查询中属于重点保护类别，审核尺度更严格。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" data-count="61">👍 <span>61</span></button>
+            <button class="mini-btn fav">☆ 收藏</button>
+            <button class="mini-btn copy">🔗 复制</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 审核维度解析 -->
+  <section id="dimension">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">AUDIT DIMENSIONS</span>
+        <h2>审核维度与自查要点</h2>
+        <p>从画面、字幕、声音、文本信息、账号行为与商品信息六个维度拆解，帮助创作者在发布前完成一轮抖音禁播视频在线的自查。</p>
+      </div>
+      <div class="info-list">
+        <div class="info-item"><span class="ico">画</span><div><h3>画面维度</h3><p>关注是否出现血腥、暴露、危险动作、违禁物品以及站外联系方式等元素。快速闪过的画面同样可能被抽帧识别，剪辑时避免“一闪而过”的规避心态。</p></div></div>
+        <div class="info-item"><span class="ico">字</span><div><h3>字幕与文案维度</h3><p>绝对化用语、夸大功效、诱导互动与低俗谐音都容易触发识别。字幕应完整可读，避免使用变体字规避审核，这反而会提高人工复核概率。</p></div></div>
+        <div class="info-item"><span class="ico">声</span><div><h3>声音与配乐维度</h3><p>背景音乐版权、口播中的敏感表述、不合时宜的夸张音效均需留意。使用授权曲库并校对语音识别结果，可显著降低误判和内容被处理的风险。</p></div></div>
+        <div class="info-item"><span class="ico">号</span><div><h3>账号行为维度</h3><p>短时间高频发布相似内容、集中引导站外、批量搬运素材等行为，会影响账号整体的内容安全评估，进而放大单条视频的审核强度。</p></div></div>
+        <div class="info-item"><span class="ico">商</span><div><h3>商品与营销维度</h3><p>带货内容应确保商品资质齐全、宣传与详情页一致，避免价格误导、虚假对比和赠品承诺不清。营销话术的严谨性直接影响内容的可持续发布。</p></div></div>
+        <div class="info-item"><span class="ico">评</span><div><h3>评论与互动维度</h3><p>评论区出现的违规引导同样会影响内容整体评价。建议及时清理违规评论，设置关键词过滤，避免争议内容在互动中被进一步放大。</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 申诉流程 -->
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">APPEAL PROCESS</span>
+        <h2>违规内容处理与申诉流程参考</h2>
+        <p>当视频被提示违规时，可按以下四个步骤梳理材料与时间线，提高申诉描述的可读性与证据完整度。流程供参考，具体以平台通知为准。</p>
+      </div>
+      <div class="steps">
+        <div class="step card"><h3>确认通知内容</h3><p style="font-size:.9rem">读取站内通知中的违规类型、处理方式和时间节点，核对是否需要补正材料，避免在未确认原因前反复提交。</p></div>
+        <div class="step card"><h3>回看原始素材</h3><p style="font-size:.9rem">导出未压缩的原始工程与素材，逐帧核对画面、字幕与音频，找出可能被识别的关键片段并标注时间码。</p></div>
+        <div class="step card"><h3>整理说明与证据</h3><p style="font-size:.9rem">用客观陈述描述创作意图、素材来源与授权情况，附上资质文件、拍摄授权或商品证明，避免情绪化表达。</p></div>
+        <div class="step card"><h3>提交并记录进展</h3><p style="font-size:.9rem">在申诉入口提交后保留提交编号与时间，按通知要求等待回复；若结果未变，可补充新材料后再次说明。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 实务解析 + 评论 -->
+  <section id="cases">
+    <div class="wrap split">
+      <div>
+        <div class="section-head">
+          <span class="eyebrow">INSIGHTS</span>
+          <h2>创作者实务解析与社区经验</h2>
+          <p>结合近期创作者反馈，整理几类在抖音禁播视频在线查询中讨论度较高的场景，涉及规则理解与创作调整思路。</p>
+        </div>
+        <div class="card" style="margin-bottom:1rem">
+          <h3>案例一：养生口播中的疗效描述</h3>
+          <p>多位健康类创作者反馈，日常分享中出现“连续七天”“彻底改善”等表述后，视频被提示含有功效宣称。调整思路是把个体体验与普遍结论分开，明确“个人感受不代表治疗效果”，并补充“如有不适请就医”的提示字幕。改写后的同主题内容发布表现明显更稳定。</p>
+        </div>
+        <div class="card" style="margin-bottom:1rem">
+          <h3>案例二：剧情类内容中的冲突场面</h3>
+          <p>剧情号常使用推搡、辱骂、道具武器等元素制造张力，误判多发生在冲突最激烈的三到五秒。可行做法是用音效与转场做暗示，避免直接呈现伤害细节，同时在结尾补充正向引导，减少被认定为不良示范的可能。</p>
+        </div>
+        <div class="card" style="margin-bottom:1rem">
+          <h3>案例三：带货切片中的价格与赠品</h3>
+          <p>直播切片若沿用现场的口头承诺，容易与实际商品页不一致。建议在剪辑阶段增加字幕校对环节，统一价格、规格与赠品表述，删除“全网最低”等比较性说法，并以商品详情页为准。</p>
+        </div>
+
+        <div class="card">
+          <h3>创作者留言</h3>
+          <p style="font-size:.9rem;color:var(--ink-3)">点击下方按钮展开留言，内容为创作者经验整理。</p>
+          <button class="btn btn-line" id="commentToggle" aria-expanded="false" aria-controls="commentList">展开留言（3）</button>
+          <div class="comment-list" id="commentList">
+            <div class="comment"><b>剪辑小周</b><span>2026-11-28</span><p>把口播稿先过一遍敏感词表，再进录音环节，返工少了很多，抖音禁播视频在线的自查清单确实省时间。</p></div>
+            <div class="comment"><b>阿禾同学</b><span>2026-11-30</span><p>剧情冲突镜头加了转场和字幕提示，重新发布没有被提示，说明呈现方式真的很重要。</p></div>
+            <div class="comment"><b>山间杂货铺</b><span>2026-12-02</span><p>切片统一价格字幕之后，商品页和视频描述对得上了，售后沟通也顺畅不少。</p></div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="card" aria-label="自查清单">
+        <h2 style="font-size:1.1rem">发布前十分钟自查清单</h2>
+        <div class="info-list" style="margin-top:.6rem">
+          <div class="info-item" style="box-shadow:none"><span class="ico">1</span><div><h3 style="font-size:.95rem">文案通读</h3><p>检查绝对化用语、夸大承诺与诱导互动表述。</p></div></div>
+          <div class="info-item" style="box-shadow:none"><span class="ico">2</span><div><h3 style="font-size:.95rem">画面抽检</h3><p>重点看危险动作、联系方式与第三方标识。</p></div></div>
+          <div class="info-item" style="box-shadow:none"><span class="ico">3</span><div><h3 style="font-size:.95rem">音频核对</h3><p>确认配乐授权与口播敏感词识别结果。</p></div></div>
+          <div class="info-item" style="box-shadow:none"><span class="ico">4</span><div><h3 style="font-size:.95rem">商品比对</h3><p>核对价格、规格、赠品与资质文件。</p></div></div>
+          <div class="info-item" style="box-shadow:none"><span class="ico">5</span><div><h3 style="font-size:.95rem">记录留档</h3><p>保存原始素材与授权证明，便于后续说明。</p></div></div>
+        </div>
+        <button class="btn btn-primary" id="copyLink" style="width:100%;margin-top:1rem">复制本页链接</button>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于抖音禁播视频在线的常见问题</h2>
+        <p>整理创作者最常问到的规则理解与操作问题，点击问题展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">视频被提示违规，一定会被下架吗？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>不一定。违规处理包含提示、流量限制、内容不可见等不同形式。具体取决于违规类型与账号历史表现，建议以站内通知标注的处理方式为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">申诉需要准备哪些材料？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>通常需要原始素材、授权证明、资质文件以及清晰的文字说明。材料越能对应到具体时间码与画面，说明的可读性越高。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么同类内容别人能发，我的却被限流？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>审核会综合账号状态、发布频率、互动环境与画面呈现方式。同一主题在不同剪辑手法与话术下，判定结果可能存在差异，建议对照自查清单调整表达。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">用谐音字或变体字能规避审核吗？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>不建议。变体表达不仅无法稳定通过识别，还可能被认定为刻意规避，提高人工复核概率，并影响账号的内容安全评估。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">抖音禁播视频在线查询的结果具有约束力吗？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>本页内容用于自查参考与经验整理，不构成官方结论。涉及具体内容处理，请以平台通知与规则说明为最终依据。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>有新的争议场景或规则疑问？</h2>
+          <p>把遇到的具体情形与时间码描述清楚，我们会整理进抖音禁播视频在线的参考条目中，帮助更多创作者少走弯路。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <button class="btn btn-primary" id="feedbackBtn">提交反馈</button>
+          <button class="btn btn-ghost" id="shareBtn">分享给同行</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>抖音禁播视频在线</h4>
+        <p>面向内容创作者的风控参考平台，持续整理违规类型、审核维度与申诉经验，帮助账号稳定运营。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#risk">风险类型库</a>
+        <a href="#dimension">审核维度</a>
+        <a href="#process">申诉流程</a>
+      </div>
+      <div>
+        <h4>实务内容</h4>
+        <a href="#cases">案例解析</a>
+        <a href="#faq">常见问题</a>
+        <a href="#contact">反馈入口</a>
+      </div>
+      <div>
+        <h4>使用提示</h4>
+        <a href="#top">回到页首</a>
+        <a href="#faq">自查清单</a>
+        <a href="#process">材料准备</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 抖音禁播视频在线 · 内容仅供自查参考</span>
+      <span>更新于 2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "抖音禁播视频在线",
+  "url": "https://example.com/douyin-ban-online/",
+  "description": "抖音禁播视频在线查询平台，汇总违规类型、申诉流程与审核口径，帮助创作者快速判断内容风险、合规发布与申诉。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "抖音禁播视频在线"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/douyin-ban-online/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('#chips .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#riskGrid .risk-card'));
+  var resultNote = document.getElementById('resultNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOk = activeTag === 'all' || card.dataset.tag === activeTag;
+      var text = card.textContent.toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.classList.toggle('hidden', !show);
+      if(show) shown++;
+    });
+    resultNote.textContent = '共展示 ' + shown + ' 条参考条目' + (q ? '（关键词：' + searchInput.value.trim() + '）' : '');
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.mini-btn.like');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.dataset.count, 10);
+      var liked = likeBtn.classList.toggle('on');
+      span.textContent = liked ? base + 1 : base;
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(liked) toast('已点赞，感谢反馈');
+      return;
+    }
+    var favBtn = e.target.closest('.mini-btn.fav');
+    if(favBtn){
+      var on = favBtn.classList.toggle('on');
+      favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.mini-btn.copy');
+    if(copyBtn){
+      var card = copyBtn.closest('.risk-card');
+      var title = card ? card.querySelector('h3').textContent : document.title;
+      copyText(title + ' — 抖音禁播视频在线');
+      toast('条目要点已复制');
+    }
+  });
+
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).catch(function(){});
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(err){}
+      document.body.removeChild(ta);
+    }
+  }
+
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(){
+    copyText(location.href);
+    toast('页面链接已复制');
+  });
+
+  /* 评论展开 */
+  var commentToggle = document.getElementById('commentToggle');
+  var commentList = document.getElementById('commentList');
+  commentToggle.addEventListener('click', function(){
+    var open = commentList.classList.toggle('show-all');
+    var comments = commentList.querySelectorAll('.comment');
+    if(open){
+      comments.forEach(function(c){ c.classList.add('show'); });
+      commentToggle.textContent = '收起留言';
+      commentToggle.setAttribute('aria-expanded','true');
+    } else {
+      comments.forEach(function(c){ c.classList.remove('show'); });
+      commentToggle.textContent = '展开留言（3）';
+      commentToggle.setAttribute('aria-expanded','false');
+    }
+  });
+  commentList.classList.add('show-all');
+  commentList.querySelectorAll('.comment').forEach(function(c){ c.classList.add('show'); });
+  commentToggle.textContent = '收起留言';
+  commentToggle.setAttribute('aria-expanded','true');
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 卡片键盘操作 */
+  cards.forEach(function(card){
+    card.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){
+        e.preventDefault();
+        var fav = card.querySelector('.mini-btn.fav');
+        if(fav) fav.click();
+      }
+    });
+  });
+
+  /* 反馈与分享 */
+  document.getElementById('feedbackBtn').addEventListener('click', function(){
+    toast('反馈已记录，感谢你的补充');
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: location.href}).catch(function(){});
+    } else {
+      copyText(location.href);
+      toast('链接已复制，可直接分享');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
