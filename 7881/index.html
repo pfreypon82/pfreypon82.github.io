@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7881官网_游戏交易平台_账号安全交易服务</title>
+<meta name="description" content="7881官网是面向玩家的安全游戏交易平台，提供账号交易、装备寄售与担保服务，支持实名验号、资金托管与售后保障。">
+<meta name="keywords" content="7881官网,游戏交易平台,账号交易,游戏装备交易,安全担保">
+<meta name="theme-color" content="#0e3b6f">
+<link rel="canonical" href="https://www.7881.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "7881官网",
+  "url": "https://www.7881.com/",
+  "description": "7881官网是面向玩家的安全游戏交易平台，提供账号交易、装备寄售与担保服务。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "7881官网",
+    "url": "https://www.7881.com/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0e3b6f;
+  --brand-2:#1f6fb2;
+  --brand-3:#2ea3e0;
+  --accent:#f2a01e;
+  --accent-2:#ffc65c;
+  --ink:#111c2b;
+  --ink-2:#3d4d63;
+  --ink-3:#6b7d95;
+  --line:#dfe7f0;
+  --bg:#f4f8fc;
+  --bg-2:#eaf2fa;
+  --white:#ffffff;
+  --ok:#0f9d76;
+  --danger:#d94b4b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(14,59,111,.10);
+  --shadow-sm:0 4px 14px rgba(14,59,111,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;letter-spacing:.2px}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:999}
+.skip:focus{left:12px;top:12px}
+
+/* Header */
+.header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:18px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.28rem;color:var(--brand);letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(140deg,var(--brand-2),var(--brand-3));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(31,111,178,.35);
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:8px 13px;border-radius:10px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--bg-2);color:var(--brand)}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:9px 14px;font-size:.9rem;font-weight:700;cursor:pointer;
+}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0a2c56 0%,#124a86 45%,#1f6fb2 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(46,163,224,.45),transparent 55%),
+             radial-gradient(circle at 12% 88%,rgba(242,160,30,.28),transparent 50%);
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:44px;padding:72px 0 78px;align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);margin-bottom:.4em}
+.hero .lead{font-size:clamp(1rem,1.7vw,1.15rem);color:#dcebf8;max-width:56ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 30px;padding:0;list-style:none}
+.hero-tags li{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:6px 14px;border-radius:999px;font-size:.86rem;color:#eaf4fd;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:14px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:13px 26px;border-radius:12px;font-weight:700;font-size:.97rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#2a1a00;box-shadow:0 8px 20px rgba(242,160,30,.4)}
+.btn-primary:hover{background:var(--accent-2);color:#2a1a00}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:20px;padding:22px;backdrop-filter:blur(6px);
+}
+.hero-card h3{font-size:1rem;color:#fff;margin-bottom:14px}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;text-align:center}
+.stat-row b{display:block;font-size:1.5rem;color:var(--accent-2)}
+.stat-row span{font-size:.8rem;color:#cfe2f4}
+.hero-card ul{list-style:none;margin:18px 0 0;padding:0;font-size:.9rem;color:#dcebf8}
+.hero-card li{padding:7px 0;border-top:1px dashed rgba(255,255,255,.22);display:flex;gap:8px}
+.hero-card li::before{content:"✓";color:var(--accent-2);font-weight:700}
+
+/* Sections */
+.section{padding:66px 0}
+.section-alt{background:var(--white)}
+.section-head{max-width:720px;margin-bottom:34px}
+.section-head h2{font-size:clamp(1.45rem,2.8vw,2rem);color:var(--brand)}
+.section-head p{color:var(--ink-3);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.6px;
+  color:var(--brand-2);background:var(--bg-2);padding:5px 12px;border-radius:999px;margin-bottom:12px;
+}
+
+/* Grid cards */
+.grid{display:grid;gap:20px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;box-shadow:var(--shadow-sm);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd6ee}
+.card h3{font-size:1.08rem;color:var(--brand)}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:0}
+.card .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(140deg,#e6f1fb,#d3e7f9);color:var(--brand-2);
+  font-weight:800;font-size:1.05rem;margin-bottom:14px;
+}
+.card-media{border-radius:12px;margin-bottom:16px;border:1px solid var(--line);background:var(--bg-2)}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:22px}
+.search-box{position:relative;flex:1 1 240px;min-width:180px}
+.search-box input{
+  width:100%;padding:12px 14px 12px 40px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-3);outline:none;box-shadow:0 0 0 3px rgba(46,163,224,.18)}
+.search-box .s-ico{position:absolute;left:13px;top:50%;transform:translateY(-50%);color:var(--ink-3);font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.87rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.86rem;color:var(--ink-3);margin:0 0 18px}
+.empty{
+  display:none;padding:34px;text-align:center;color:var(--ink-3);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty.show{display:block}
+
+/* List cards */
+.item{display:flex;flex-direction:column;gap:10px}
+.item-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.badge{
+  display:inline-block;font-size:.74rem;font-weight:800;padding:4px 10px;border-radius:999px;
+  background:#eaf6f1;color:var(--ok);border:1px solid #c7e9db;
+}
+.badge.warn{background:#fff5e6;color:#a86b00;border-color:#f6dcb2}
+.item-title{font-size:1.02rem;color:var(--brand);font-weight:800;margin:0}
+.item-desc{color:var(--ink-2);font-size:.92rem;margin:0}
+.item-foot{display:flex;align-items:center;gap:10px;margin-top:auto;padding-top:12px;border-top:1px dashed var(--line)}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:10px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:.85rem;
+  font-weight:600;cursor:pointer;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand-3);color:var(--brand);background:var(--bg-2)}
+.icon-btn.active{background:#eaf6f1;border-color:#b9e3d1;color:var(--ok)}
+.icon-btn.liked{background:#fdeceb;border-color:#f3c5c2;color:var(--danger)}
+
+/* Steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;list-style:none;margin:0;padding:0}
+.steps li{
+  position:relative;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 22px 22px;box-shadow:var(--shadow-sm);
+}
+.steps li::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;top:-16px;left:22px;background:var(--brand);color:#fff;
+  font-weight:800;font-size:.82rem;padding:5px 11px;border-radius:999px;
+}
+.steps h3{font-size:1rem;color:var(--brand);margin-top:6px}
+.steps p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* Table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--bg-2);color:var(--brand);font-weight:800;white-space:nowrap}
+tbody tr:hover{background:#f7fbff}
+td strong{color:var(--brand-2)}
+
+/* FAQ */
+.faq{display:grid;gap:12px}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:18px 20px;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+}
+.faq-q:hover{background:#f7fbff;color:var(--brand)}
+.faq-q .arrow{transition:transform .22s;color:var(--brand-2);font-size:1.1rem;flex:none}
+.faq-item.open .faq-q{color:var(--brand)}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px}
+.faq-a p{padding:0 0 18px;margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* Stats band */
+.band{
+  background:linear-gradient(120deg,#0d3661,#1c63a6);
+  color:#fff;border-radius:22px;padding:44px 34px;box-shadow:var(--shadow);
+}
+.band-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;text-align:center}
+.band b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--accent-2)}
+.band span{font-size:.88rem;color:#cfe2f4}
+
+/* Footer */
+.footer{background:#0b2340;color:#c6d6e6;padding:52px 0 26px;margin-top:10px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
+.footer h3{color:#fff;font-size:.98rem;margin-bottom:14px}
+.footer p{font-size:.88rem;color:#9fb6cd}
+.footer ul{list-style:none;padding:0;margin:0}
+.footer li{margin-bottom:9px;font-size:.88rem;color:#9fb6cd}
+.footer a{color:#9fb6cd}
+.footer a:hover{color:var(--accent-2)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:20px;
+  display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.82rem;color:#89a2bb;
+}
+.footer .logo{color:#fff}
+.footer .logo-mark{box-shadow:none}
+
+/* Back to top + toast */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:14px;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(14,59,111,.3);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,26px);
+  background:rgba(11,35,64,.95);color:#fff;padding:12px 22px;border-radius:12px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s;z-index:200;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:34px;padding:56px 0 60px}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .band-grid{grid-template-columns:repeat(2,1fr);gap:22px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-inner{height:60px}
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:60px;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:10px 4vw 16px;box-shadow:var(--shadow);
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:2px}
+  .nav a{padding:12px 14px;font-size:1rem}
+  .section{padding:48px 0}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .band{padding:32px 20px;border-radius:18px}
+  .band-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-card .stat-row{grid-template-columns:1fr;gap:8px}
+  .stat-row b{font-size:1.3rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="7881官网 首页">
+      <span class="logo-mark" aria-hidden="true">7881</span>
+      <span>7881官网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">核心服务</a></li>
+        <li><a href="#market">交易专区</a></li>
+        <li><a href="#safe">安全保障</a></li>
+        <li><a href="#process">交易流程</a></li>
+        <li><a href="#compare">费用说明</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#dcefff">7881官网 · 玩家可信赖的交易平台</span>
+        <h1>7881官网：让每一次账号与装备交易都安心托付</h1>
+        <p class="lead">从实名验号、资金托管到售后回访，7881官网把复杂的游戏交易拆解为清晰可查的几个步骤。无论你是想出手闲置账号，还是希望快速补齐心仪装备，都能在这里找到可验证、可追溯的交易路径。</p>
+        <ul class="hero-tags">
+          <li>实名验号</li>
+          <li>资金托管</li>
+          <li>纠纷介入</li>
+          <li>保单售后</li>
+          <li>7×12 小时客服</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#market">浏览交易专区</a>
+          <a class="btn btn-ghost" href="#safe">了解安全保障</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="平台数据概览">
+        <h3>平台实时概览</h3>
+        <div class="stat-row">
+          <div><b>26.8万</b><span>累计成交笔数</span></div>
+          <div><b>99.6%</b><span>交易完成率</span></div>
+          <div><b>4.9/5</b><span>用户综合评分</span></div>
+        </div>
+        <ul>
+          <li>交易双方实名信息双向校验</li>
+          <li>客服介入最快 15 分钟响应</li>
+          <li>每笔订单留存完整操作日志</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">核心服务</span>
+        <h2>7881官网提供的四类交易服务</h2>
+        <p>交易本身就是一件需要被认真对待的事。7881官网把服务拆成账号交易、装备寄售、代练陪玩与保障咨询四个方向，每一类都有独立的验号流程与售后口径。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="ico" aria-hidden="true">账</div>
+          <h3>账号交易</h3>
+          <p>针对高等级、稀有外观与全解锁进度账号，7881官网提供资质核验、绑定解除指导与过户确认。买家可在托管期内完成登录测试，确认无误后再放款。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">装</div>
+          <h3>装备寄售</h3>
+          <p>装备、材料与货币类标的支持寄售上架。平台对物品描述、数量与来源说明做前置审核，减少描述不符引发的沟通成本，让成交更干脆。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">陪</div>
+          <h3>代练与陪玩</h3>
+          <p>接到区服与段位要求后，接单方会先与需求方确认进度节奏与时段安排。7881官网保留任务节点记录，出现进度偏差可由客服按约定协调处理。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">保</div>
+          <h3>保障咨询</h3>
+          <p>对交易规则、风控判定或售后进度有疑问，可直接联系客服获取解释。我们倾向于把规则讲在前面，而不是等问题发生后才补救。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="market">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">交易专区</span>
+        <h2>正在流通的账号与装备标的</h2>
+        <p>下面列出的标的均来自 7881官网已通过前置审核的挂单。你可以用关键词搜索，或用标签快速筛选；卡片上的点赞与收藏会即时保存状态，方便你回头比对。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <span class="s-ico" aria-hidden="true">🔍</span>
+          <label class="skip" for="searchInput">搜索标的</label>
+          <input id="searchInput" type="search" placeholder="搜索区服、段位或物品关键词，例如：巅峰、全皮肤" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip" type="button" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-tag="账号" aria-pressed="false">账号</button>
+          <button class="chip" type="button" data-tag="装备" aria-pressed="false">装备</button>
+          <button class="chip" type="button" data-tag="代练" aria-pressed="false">代练</button>
+          <button class="chip" type="button" data-tag="高价值" aria-pressed="false">高价值</button>
+        </div>
+      </div>
+
+      <p class="result-note" id="resultNote" aria-live="polite">共展示 6 条标的，按上架时间排序。</p>
+
+      <div class="grid grid-3" id="itemGrid">
+        <article class="card item" data-tag="账号 高价值">
+          <div class="item-top">
+            <span class="badge">已验号</span>
+            <span class="badge warn">高价值</span>
+          </div>
+          <h3 class="item-title">全解锁进度账号 · 巅峰段位</h3>
+          <p class="item-desc">区服信息完整，主线与赛季进度齐全，绑定关系清晰。挂单区：华东一区，适合希望省去养成周期的买家。</p>
+          <img class="card-media" src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=760&q=70" alt="7881官网账号交易标的：全解锁进度账号的界面展示图" loading="lazy" width="760" height="420">
+          <div class="item-foot">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="like-count">128</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tag="装备 高价值">
+          <div class="item-top">
+            <span class="badge">来源可查</span>
+            <span class="badge warn">高价值</span>
+          </div>
+          <h3 class="item-title">稀有外观套装 · 限定版本</h3>
+          <p class="item-desc">限定外观成套转让，附完整来源说明。平台对物品描述逐条比对，减少“图片与实物不一致”的争议。</p>
+          <img class="card-media" src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=760&q=70" alt="7881官网装备寄售标的：限定版稀有外观套装展示" loading="lazy" width="760" height="420">
+          <div class="item-foot">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="like-count">76</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tag="代练">
+          <div class="item-top">
+            <span class="badge">进度留痕</span>
+          </div>
+          <h3 class="item-title">赛季冲分代练 · 分段结算</h3>
+          <p class="item-desc">按目标段位分阶段推进，每个节点上传进度截图。需求方可在订单内查看阶段记录，避免口头约定产生分歧。</p>
+          <img class="card-media" src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=760&q=70" alt="7881官网代练服务：赛季冲分任务进度记录示意" loading="lazy" width="760" height="420">
+          <div class="item-foot">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="like-count">54</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tag="账号">
+          <div class="item-top">
+            <span class="badge">已验号</span>
+          </div>
+          <h3 class="item-title">新手指引账号 · 轻量养成</h3>
+          <p class="item-desc">适合刚接触该玩法的玩家，账号内基础资源齐备，上手路径清晰。7881官网会提示买家核对区服与登录方式后再确认。</p>
+          <img class="card-media" src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=760&q=70" alt="7881官网账号专区：轻量养成型新手账号介绍配图" loading="lazy" width="760" height="420">
+          <div class="item-foot">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="like-count">39</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tag="装备">
+          <div class="item-top">
+            <span class="badge">来源可查</span>
+          </div>
+          <h3 class="item-title">批量材料包 · 稳定供给</h3>
+          <p class="item-desc">材料类标的支持分批交付，每批完成后写入订单记录。对长期有需求的买家，可比对多份挂单后统一下单。</p>
+          <img class="card-media" src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=760&q=70" alt="7881官网材料寄售：批量材料包的库存与交付说明" loading="lazy" width="760" height="420">
+          <div class="item-foot">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="like-count">47</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tag="代练 高价值">
+          <div class="item-top">
+            <span class="badge">进度留痕</span>
+            <span class="badge warn">高价值</span>
+          </div>
+          <h3 class="item-title">陪玩组队套餐 · 固定时段</h3>
+          <p class="item-desc">指定时段组队陪玩，按场次结算。订单开始前会确认设备、语音与时段安排，出现时间冲突可提前申请调整。</p>
+          <img class="card-media" src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?auto=format&fit=crop&w=760&q=70" alt="7881官网陪玩服务：固定时段组队套餐的排期示意" loading="lazy" width="760" height="420">
+          <div class="item-foot">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="like-count">63</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="emptyState">没有找到匹配的标的。试试更换关键词，或点击“全部”标签重新查看——7881官网的交易专区会持续更新新挂单。</div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="safe">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">安全保障</span>
+        <h2>7881官网如何守住交易这条底线</h2>
+        <p>安全不是一句口号，而是由一串可以核对的机制组成。我们把风控动作前置，把责任边界写清，让买卖双方在同一个规则框架内完成交易。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">1</div>
+          <h3>双向实名校验</h3>
+          <p>交易发起前，双方都需完成实名信息核验。信息仅用于风控与售后，平台按最小必要原则留存，不在公开页面展示。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">2</div>
+          <h3>资金托管放行</h3>
+          <p>买家付款后资金由平台托管，待买家确认登录、核对物品描述无误，才触发放款。托管期内任何异议都可提交客服复核。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">3</div>
+          <h3>异常挂单拦截</h3>
+          <p>价格明显偏离区间、描述与图片不符、频繁修改信息的挂单会被系统标记，进入人工复核通道，降低踩坑概率。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">4</div>
+          <h3>纠纷三级处理</h3>
+          <p>小额争议由客服直接协调；涉及金额较高或证据复杂的情况，转入专席复核；仍无法达成一致的，按公示规则给出处理结论。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">5</div>
+          <h3>全过程操作留痕</h3>
+          <p>挂单、改价、付款、确认、放款等关键动作均记录时间与操作方，争议时可直接调取，判断依据清晰。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">6</div>
+          <h3>售后回访机制</h3>
+          <p>成交后系统会在约定周期发起回访，确认账号状态稳定、物品交付完整，若出现异常可及时进入售后流程。</p>
+        </article>
+      </div>
+
+      <div class="band" style="margin-top:34px">
+        <div class="band-grid">
+          <div><b>15 分钟</b><span>客服首响平均时长</span></div>
+          <div><b>26.8 万</b><span>累计完成交易</span></div>
+          <div><b>3 级</b><span>纠纷处理梯队</span></div>
+          <div><b>100%</b><span>关键动作留痕</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">交易流程</span>
+        <h2>四步走完一笔交易</h2>
+        <p>流程越清楚，扯皮越少。7881官网把一笔交易压缩为四个动作，每个动作都有对应状态与提醒，新手也能看懂自己在哪一步。</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>发布或挑选</h3>
+          <p>卖家补充区服、进度与交付方式，买家按标签筛选比对。信息填写越完整，成交速度通常越快。</p>
+        </li>
+        <li>
+          <h3>下单并托管</h3>
+          <p>确认标的后下单付款，资金进入平台托管。此时双方都会收到订单状态提醒，避免信息不同步。</p>
+        </li>
+        <li>
+          <h3>核验与确认</h3>
+          <p>买家在托管期内登录核验，逐项比对待确认内容。有疑问及时在订单内留言，客服可介入查看记录。</p>
+        </li>
+        <li>
+          <h3>放款与售后</h3>
+          <p>确认无误后平台放款给卖家，订单进入售后观察期。观察期内出现异常，可提交凭证申请处理。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="compare">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">费用说明</span>
+        <h2>各类标的服务费与保障范围对照</h2>
+        <p>费用结构透明是信任的前提。下表按服务类型列出 7881官网的费率区间与对应保障内容，实际以订单页展示为准。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="skip">7881官网各类交易服务费率与保障范围对照表</caption>
+          <thead>
+            <tr>
+              <th scope="col">服务类型</th>
+              <th scope="col">服务费区间</th>
+              <th scope="col">托管方式</th>
+              <th scope="col">保障内容</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>账号交易</strong></td>
+              <td>按成交额阶梯计费</td>
+              <td>全额托管</td>
+              <td>验号核验、绑定指导、观察期售后</td>
+            </tr>
+            <tr>
+              <td><strong>装备寄售</strong></td>
+              <td>按单笔固定比例</td>
+              <td>全额托管</td>
+              <td>描述比对、分批交付留痕、争议复核</td>
+            </tr>
+            <tr>
+              <td><strong>代练陪玩</strong></td>
+              <td>按阶段结算</td>
+              <td>分段托管</td>
+              <td>节点进度记录、时段协调、进度偏差处理</td>
+            </tr>
+            <tr>
+              <td><strong>高价值标的</strong></td>
+              <td>专属客服一对一</td>
+              <td>全额托管＋专席复核</td>
+              <td>全流程留痕、优先响应、专项售后通道</td>
+            </tr>
+            <tr>
+              <td><strong>保障咨询</strong></td>
+              <td>免费</td>
+              <td>—</td>
+              <td>规则解读、风控判定说明、售后进度查询</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:20px;color:var(--ink-3);font-size:.9rem">提示：费率会随标的类型与活动策略调整，下单前请以订单结算页金额为最终依据。7881官网不会通过站外私下渠道要求买家转账。</p>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于交易，你可能想先问清楚的事</h2>
+        <p>这些问题来自真实咨询中最常被提起的几类。点击标题即可展开，内容将随规则更新而同步修订。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在 7881官网交易账号，买家需要注意什么？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>下单前请先核对区服、等级、进度与绑定状态是否与描述一致；付款后不要急于确认，务必在托管期内完成登录测试与逐项比对。确认前发现问题，直接在订单内留言并联系客服，保留沟通记录更利于后续复核。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">资金托管具体是怎么运作的？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>买家付款后，资金先由平台托管而非直接转入卖家账户。等待买家在托管期内完成核验并点击确认，平台才会触发放款；若期间存在争议，资金保持托管状态，待客服或专席给出处理结论后再行释放。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">卖家挂单被拦截是什么意思？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>系统会对价格异常、描述与图片不一致、短时间内频繁修改信息等情形进行标记，进入人工复核。这并非认定违规，而是给交易加一道检查；复核通过后挂单会正常展示，若信息确有缺失，按提示补充即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">代练任务的进度如何确认？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>代练类订单按约定节点推进，每个节点完成后由接单方上传进度记录，需求方在订单内查看并确认。若进度与约定存在偏差，可先与接单方沟通调整排期，沟通不成再由客服依照订单约定协调处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">售后观察期内出现问题怎么处理？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>请在观察期内尽快通过订单页提交问题说明与相关凭证。平台会调取交易期间的操作记录进行复核，并按公示规则给出结论。越早提交、凭证越完整，处理效率通常越高。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何联系 7881官网客服？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>登录后可在订单页发起客服会话，或在页面右下角入口提交咨询。平台不会通过站外私人渠道要求你转账或提供密码，凡涉及资金与账号安全的操作，都请在平台内完成。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌说明</span>
+        <h2>为什么玩家愿意把 7881官网 加进收藏夹</h2>
+      </div>
+      <div class="grid grid-2">
+        <div>
+          <h3 style="color:var(--brand)">把规则写清楚，比承诺更重要</h3>
+          <p style="color:var(--ink-2)">交易平台的价值不止于撮合，更在于把可能出问题的地方提前讲明白。7881官网在挂单环节就要求卖家填写区服、进度、交付方式等关键字段，买家则能在同页完成比对与判断。信息对称了，沟通成本自然下降。</p>
+          <p style="color:var(--ink-2)">我们同样重视边界感：平台不鼓励站外私下交易，也不会索要账号密码。所有涉及资金流转的动作都发生在托管流程内，售后判断依据的是订单记录而非口头说法。</p>
+        </div>
+        <div>
+          <h3 style="color:var(--brand)">持续打磨的细节体验</h3>
+          <p style="color:var(--ink-2)">从筛选标签到订单状态提醒，7881官网不断在细节上做减法：让买家更快找到合适标的，让卖家更快获得清晰反馈。列表支持关键词搜索与标签组合筛选，点赞与收藏状态本地即时保存，方便你逐条对比后做决定。</p>
+          <p style="color:var(--ink-2)">如果你对规则有疑问，常见问题区已覆盖多数场景；仍有不确定的地方，欢迎通过客服入口提问。把问题问在交易之前，永远比事后补救更省心。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#top" aria-label="7881官网 首页">
+          <span class="logo-mark" aria-hidden="true">7881</span>
+          <span>7881官网</span>
+        </a>
+        <p style="margin-top:14px">7881官网聚焦账号交易、装备寄售与代练陪玩等场景，以实名验号、资金托管与纠纷复核为核心机制，为玩家提供可追溯的交易环境。</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#services">核心服务</a></li>
+          <li><a href="#market">交易专区</a></li>
+          <li><a href="#safe">安全保障</a></li>
+          <li><a href="#process">交易流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#compare">费用说明</a></li>
+          <li><button class="icon-btn" type="button" id="copyLinkBtn" style="margin-top:2px">复制本页链接</button></li>
+          <li><button class="icon-btn" type="button" id="shareBtn" style="margin-top:8px">分享给好友</button></li>
+        </ul>
+      </div>
+      <div>
+        <h3>安全提示</h3>
+        <ul>
+          <li>所有交易请在平台内完成</li>
+          <li>官方不会索要账号密码</li>
+          <li>遇异常请立即联系客服</li>
+          <li>保留订单沟通记录</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 7881官网 · 保留所有权利</span>
+      <span>安全交易 · 实名验号 · 资金托管</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#itemGrid .item'));
+  var emptyState = document.getElementById('emptyState');
+  var resultNote = document.getElementById('resultNote');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(el){
+      var tags = (el.getAttribute('data-tag') || '');
+      var text = el.textContent.toLowerCase();
+      var tagOk = (activeTag === '全部') || tags.indexOf(activeTag) > -1;
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var ok = tagOk && kwOk;
+      el.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyState.classList.toggle('show', shown === 0);
+    resultNote.textContent = shown === 0
+      ? '当前条件下没有匹配标的，请调整筛选。'
+      : '共展示 ' + shown + ' 条标的，按上架时间排序。';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      activeTag = c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，可在筛选时快速回看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可发给好友查看');
+      }, function(){
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title:'7881官网', url: window.location.href }).catch(function(){});
+    } else {
+      showToast('可在浏览器菜单中分享本页，或直接复制链接发送');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#primaryNav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
